@@ -1,0 +1,39 @@
+*{
+
+    box-sizing: border-box;
+}
+
+
+.carta{
+    width: 400px;
+    height: 500px;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    margin: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+margin: auto;
+
+}
+
+h2{
+text-align: center;
+
+}
+
+p{
+    font-size: 1em;
+}
+
+.mini{
+
+    padding: 5px;
+    background-color: #fff;
+    border: 1px solid black;
+    width: 75%;
+
+    margin: auto;
+}

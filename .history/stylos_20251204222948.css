@@ -1,0 +1,48 @@
+.plan-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #f7f9ff;
+  padding: 20px;
+  border-radius: 15px;
+
+  width: 350px; /* ajusta según tu diseño */
+  font-family: sans-serif;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  width: 45px;
+  height: 45px;
+  background: #e6eaff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.info h4 {
+  margin: 0;
+  color: #1b1d3b;
+  font-size: 16px;
+}
+
+.info p {
+  margin: 0;
+  color: #7b839b;
+  font-size: 14px;
+}
+
+.change {
+  color: #382ae1;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
